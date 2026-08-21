@@ -9,3 +9,4 @@
 | 2026-08-21 | 4 | CONTRÔLÉ | Étape 4 validée. README, affiche ImageGen, section workflow, deux liens WhatsApp 3D, PWA v2, `.gitignore` et `.nojekyll` préparés. Tests statiques et HTTP réussis ; contrôle visuel navigateur non exécuté. | Préparer le commit. |
 | 2026-08-21 | 4 - correction issue | CONTRÔLÉ | Module 1 PDF de démonstration créé et contrôlé sur six pages. Le bouton final devient un téléchargement réel. | Inclure la correction dans le commit. |
 | 2026-08-21 | 5 | CONTRÔLÉ | Inventaire, diff, taille, secrets et index contrôlés. Commit local autorisé ; aucune action distante. | Créer le commit et attendre l’autorisation de l’étape 6. |
+| 2026-08-21 | 6 | EN COURS | Liaison du dépôt, push et Pull Request explicitement autorisés. Dépôt cible public, vide et contrôlé. | Pousser les branches, créer l’issue et la Pull Request. |
