@@ -63,9 +63,9 @@ Ce document de six pages présente des mots qui affaiblissent ou renforcent un m
 
 - Dépôt : <https://github.com/elhisse-CLPrepas/atelier-valerie-ia>
 - Source Pages prévue : branche `main`, dossier `/(root)`
-- URL attendue : <https://elhisse-clprepas.github.io/atelier-valerie-ia/>
+- Site publié : <https://elhisse-clprepas.github.io/atelier-valerie-ia/>
 
-L’adresse Pages sera déclarée vérifiée seulement après le déploiement et les tests distants de l’étape 8.
+La publication GitHub Pages depuis `main / (root)` a été vérifiée en HTTPS le 21 août 2026.
 
 ## WhatsApp
 

@@ -1,7 +1,7 @@
 # Étape 8 — Documentation et GitHub Pages
 
 **Séance concernée :** 24 — Publier, vérifier et prouver  
-**Statut :** EN COURS
+**Statut :** CONTRÔLÉ
 
 ## Objectif
 
@@ -87,5 +87,16 @@ Aucune erreur. Le `404` de l’API Pages signifie ici que le site Pages n’est 
 
 ## Prochaine action
 
-Recevoir l’autorisation publique exacte, pousser la documentation locale, activer Pages et vérifier l’URL réelle.
+Faire contrôler le rendu mobile, l’installation PWA et le scénario hors connexion sur un appareil ou navigateur compatible. Le livrable reste prêt pour validation humaine.
 
+## Résultat de publication
+
+- Autorisation publique : REÇUE.
+- Source Pages : `main / (root)`.
+- HTTPS forcé : OUI.
+- URL réelle : `https://elhisse-clprepas.github.io/atelier-valerie-ia/`
+- Build Pages : `1166194303`, statut `built`.
+- Exécution : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia/actions/runs/32509832935`, conclusion `success`.
+- Commit publié initialement : `7713bda`.
+- Accueil, CSS, JavaScript, affiche, PDF, manifeste, service worker, page hors connexion et JSON : HTTP 200.
+- Release : NON NÉCESSAIRE POUR CETTE PREMIÈRE PUBLICATION.

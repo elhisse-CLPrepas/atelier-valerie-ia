@@ -11,4 +11,4 @@
 | 2026-08-21 | 5 | CONTRÔLÉ | Inventaire, diff, taille, secrets et index contrôlés. Commit local autorisé ; aucune action distante. | Créer le commit et attendre l’autorisation de l’étape 6. |
 | 2026-08-21 | 6 | CONTRÔLÉ | Étape 6 validée. Branches poussées sans forçage, issue #1 créée et Pull Request #2 ouverte. | Effectuer la review de l’étape 7. |
 | 2026-08-21 | 7 | CONTRÔLÉ | Étape 7 validée. PR #2 fusionnée, auto-revue sans correction et `main` synchronisée. | Préparer la publication Pages. |
-| 2026-08-21 | 8 | EN COURS | Dépôt public et branche `main` contrôlés. Pages non configuré, aucun déploiement existant. Test local réussi. | Autorisation publique explicite requise. |
+| 2026-08-21 | 8 | CONTRÔLÉ | Publication publique autorisée. Pages activé sur `main / (root)`, déploiement réussi et ressources essentielles en HTTPS 200. | Validation humaine mobile et PWA. |

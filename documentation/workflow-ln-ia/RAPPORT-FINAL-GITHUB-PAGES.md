@@ -1,6 +1,6 @@
 # Rapport final — Workflow LN-IA S21 à S24
 
-**STATUT : ACTION HUMAINE REQUISE**
+**STATUT : PUBLICATION RÉUSSIE**
 
 - Candidate : Mme Valérie
 - Projet : Atelier Valérie IA — Challenge 100 Jours
@@ -18,7 +18,7 @@
 - Étape 5 : CONTRÔLÉE
 - Étape 6 : CONTRÔLÉE
 - Étape 7 : CONTRÔLÉE
-- Étape 8 : EN COURS
+- Étape 8 : CONTRÔLÉE
 
 ## Git et GitHub
 
@@ -31,20 +31,22 @@
 - Dépôt GitHub : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia`
 - Pull Request : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia/pull/2`
 - Source GitHub Pages prévue : `main / (root)`
-- Lien attendu : `https://elhisse-clprepas.github.io/atelier-valerie-ia/`
+- Lien GitHub Pages réel : `https://elhisse-clprepas.github.io/atelier-valerie-ia/`
+- Déploiement : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia/actions/runs/32509832935`
 
 ## Contrôles
 
 - Test local : RÉUSSI
-- Test distant Pages : NON EXÉCUTÉ
+- Test distant Pages : RÉUSSI - ressources essentielles en HTTPS 200
 - Test mobile : NON TESTÉ dans un navigateur contrôlable
 - Test PWA réel : NON TESTÉ dans un navigateur contrôlable
 - Fichiers exclus : secrets, `.env`, journaux, archives et fichiers temporaires
 - Corrections : README, affiche workflow, WhatsApp 3D, Module 1 PDF, données synchronisées et cache PWA v2
-- Décisions humaines : étapes 1 à 7 validées ; préparation de l’étape 8 autorisée
-- Actions non exécutées : activation Pages, test HTTPS final, test autre appareil
-- Actions restantes : autorisation publique, push documentaire, activation et vérification Pages
+- Décisions humaines : étapes 1 à 7 validées et publication publique explicitement autorisée
+- Actions non exécutées : test sur un autre appareil, installation PWA réelle et scénario hors connexion dans un navigateur
+- Actions restantes : validation humaine du rendu mobile et de l’expérience PWA
 - Release : NON NÉCESSAIRE POUR CETTE PREMIÈRE PUBLICATION
 
 **STATUT PÉDAGOGIQUE : PRÊT POUR VALIDATION HUMAINE**
 
+LIVRABLE PRÊT POUR VALIDATION HUMAINE — MINI-SITE ACCESSIBLE PAR GITHUB PAGES.
