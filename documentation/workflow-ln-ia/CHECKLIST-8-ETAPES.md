@@ -1,0 +1,75 @@
+# Checklist des huit étapes
+
+Une case n’est cochée que lorsqu’une preuve a été observée.
+
+## Étape 1 — Idée claire
+
+- [x] besoin formulé
+- [x] public identifié
+- [x] résultat attendu défini
+- [x] critère de réussite observable
+- [x] racine du mini-site confirmée
+- [x] version V2 indiquée
+
+## Étape 2 — Cadrage et issue
+
+- [x] périmètre défini
+- [x] fichiers autorisés listés
+- [x] fichiers protégés listés
+- [x] données à exclure listées
+- [x] critères d’acceptation écrits
+- [x] tests prévus
+- [x] preuves prévues
+- [x] issue locale créée
+
+## Étape 3 — Branche
+
+- [x] racine Git vérifiée
+- [x] état Git compris
+- [x] `.gitignore` contrôlé : absent, création prévue à l’étape 4
+- [x] historique existant préservé
+- [x] branche de travail créée
+- [x] aucune action distante exécutée
+
+## Étape 4 — Produire et tester
+
+- [x] modifications locales autorisées
+- [x] README préparé
+- [x] affiche créée et intégrée
+- [x] liens WhatsApp intégrés
+- [x] `.nojekyll` présent
+- [x] tests statiques et HTTP locaux exécutés
+- [ ] rendu mobile et comportement PWA contrôlés dans un navigateur
+
+## Étape 5 — Commit
+
+- [x] diff relu
+- [x] secrets contrôlés
+- [x] chemins indexés explicitement
+- [x] diff indexé relu
+- [x] commit créé et identifié dans le rapport de l’étape
+
+## Étape 6 — Push et Pull Request
+
+- [ ] propriétaire et dépôt vérifiés
+- [ ] remote contrôlé
+- [ ] branches poussées sans forçage
+- [ ] issue créée ou marquée simulée
+- [ ] Pull Request ouverte
+
+## Étape 7 — Review et merge
+
+- [ ] diff de la Pull Request relu
+- [ ] tests et risques relus
+- [ ] décision humaine consignée
+- [ ] merge autorisé
+- [ ] branche `main` synchronisée
+
+## Étape 8 — Documentation et Pages
+
+- [ ] méthode de déploiement justifiée
+- [ ] publication publique autorisée
+- [ ] Pages configuré sur `main` et `/(root)`
+- [ ] URL réelle récupérée et testée
+- [ ] README et rapport final complétés
+- [ ] release déclarée non nécessaire
