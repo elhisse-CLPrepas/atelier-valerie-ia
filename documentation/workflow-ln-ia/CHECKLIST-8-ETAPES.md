@@ -59,11 +59,11 @@ Une case n’est cochée que lorsqu’une preuve a été observée.
 
 ## Étape 7 — Review et merge
 
-- [ ] diff de la Pull Request relu
-- [ ] tests et risques relus
-- [ ] décision humaine consignée
-- [ ] merge autorisé
-- [ ] branche `main` synchronisée
+- [x] diff de la Pull Request relu
+- [x] tests et risques relus
+- [x] décision humaine consignée
+- [x] Pull Request #2 fusionnée manuellement
+- [x] branche `main` synchronisée sur `cf28066`
 
 ## Étape 8 — Documentation et Pages
 

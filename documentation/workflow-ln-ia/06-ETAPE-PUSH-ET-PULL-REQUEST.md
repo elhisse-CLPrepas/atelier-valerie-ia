@@ -1,7 +1,7 @@
 # Étape 6 — Push et Pull Request
 
 **Séances concernées :** 23 et 24  
-**Statut :** EN COURS
+**Statut :** CONTRÔLÉ
 
 ## Objectif
 
