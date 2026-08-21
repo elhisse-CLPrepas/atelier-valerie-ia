@@ -67,9 +67,9 @@ Une case n’est cochée que lorsqu’une preuve a été observée.
 
 ## Étape 8 — Documentation et Pages
 
-- [ ] méthode de déploiement justifiée
+- [x] méthode de déploiement justifiée : branche `main`, dossier `/(root)`
 - [ ] publication publique autorisée
 - [ ] Pages configuré sur `main` et `/(root)`
 - [ ] URL réelle récupérée et testée
-- [ ] README et rapport final complétés
-- [ ] release déclarée non nécessaire
+- [x] rapport final provisoire préparé
+- [x] release déclarée non nécessaire

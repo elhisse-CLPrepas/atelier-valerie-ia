@@ -10,4 +10,5 @@
 | 2026-08-21 | 4 - correction issue | CONTRÔLÉ | Module 1 PDF de démonstration créé et contrôlé sur six pages. Le bouton final devient un téléchargement réel. | Inclure la correction dans le commit. |
 | 2026-08-21 | 5 | CONTRÔLÉ | Inventaire, diff, taille, secrets et index contrôlés. Commit local autorisé ; aucune action distante. | Créer le commit et attendre l’autorisation de l’étape 6. |
 | 2026-08-21 | 6 | CONTRÔLÉ | Étape 6 validée. Branches poussées sans forçage, issue #1 créée et Pull Request #2 ouverte. | Effectuer la review de l’étape 7. |
-| 2026-08-21 | 7 | EN COURS | PR #2 fusionnée manuellement. Auto-revue sans correction demandée ; `main` synchronisée sur `cf28066`. | Validation humaine avant préparation de Pages. |
+| 2026-08-21 | 7 | CONTRÔLÉ | Étape 7 validée. PR #2 fusionnée, auto-revue sans correction et `main` synchronisée. | Préparer la publication Pages. |
+| 2026-08-21 | 8 | EN COURS | Dépôt public et branche `main` contrôlés. Pages non configuré, aucun déploiement existant. Test local réussi. | Autorisation publique explicite requise. |

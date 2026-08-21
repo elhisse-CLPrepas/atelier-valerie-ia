@@ -1,7 +1,7 @@
 # Étape 7 — Review et merge
 
 **Séance concernée :** 24 — Contrôle distant et décision humaine  
-**Statut :** EN COURS
+**Statut :** CONTRÔLÉ
 
 ## Objectif
 
@@ -104,4 +104,3 @@ L’utilisateur a parlé de « PR 1 ». Le contrôle a établi que `#1` est l’
 ## Prochaine action
 
 Après validation humaine de l’étape 7, préparer la publication GitHub Pages de l’étape 8. Ne pas activer Pages avant l’autorisation publique explicite prévue.
-
