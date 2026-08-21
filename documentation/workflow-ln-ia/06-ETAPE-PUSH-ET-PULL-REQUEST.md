@@ -59,7 +59,14 @@ gh pr create --draft --base main --head publication/preparer-github-pages
 
 ## Résultat observé
 
-À compléter après les actions distantes.
+- URL du dépôt : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia`
+- Remote `origin` : dépôt cible `elhisse-CLPrepas/atelier-valerie-ia`
+- Remote `source-valerie` : dépôt source préservé
+- Branche `main` : poussée et suivie sur `origin/main`
+- Branche de travail : poussée et suivie sur `origin/publication/preparer-github-pages`
+- Issue : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia/issues/1`
+- Pull Request en brouillon : `https://github.com/elhisse-CLPrepas/atelier-valerie-ia/pull/2`
+- Commits présentés : `c3fe459` et `41c1adf`
 
 ## Contrôle effectué
 
@@ -67,7 +74,7 @@ Avant action : compte `elhisse-CLPrepas`, dépôt public existant et vide, histo
 
 ## Preuve conservée
 
-À compléter avec les URL du dépôt, de l’issue et de la Pull Request.
+URL du dépôt, URL de l’issue, URL de la Pull Request et suivis de branches consignés dans cette fiche.
 
 ## Erreur ou confusion rencontrée
 
@@ -75,5 +82,4 @@ Aucune erreur bloquante avant action.
 
 ## Prochaine action
 
-Exécuter les actions autorisées, contrôler les branches distantes puis attendre la validation de l’étape 6 avant la review.
-
+Contrôler la Pull Request distante puis attendre la validation humaine de l’étape 6 avant la review.

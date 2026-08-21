@@ -1,5 +1,7 @@
 # Préparer la démonstration LN-IA pour GitHub Pages
 
+Closes #1
+
 ## Objectif
 
 Publier une version pédagogique du mini-site de Mme Valérie pour la démonstration de la séance 24.
@@ -46,4 +48,3 @@ Publier une version pédagogique du mini-site de Mme Valérie pour la démonstra
 - [ ] review humaine de la Pull Request
 - [ ] autorisation de merge
 - [ ] activation et test de GitHub Pages
-

@@ -51,11 +51,11 @@ Une case n’est cochée que lorsqu’une preuve a été observée.
 
 ## Étape 6 — Push et Pull Request
 
-- [ ] propriétaire et dépôt vérifiés
-- [ ] remote contrôlé
-- [ ] branches poussées sans forçage
-- [ ] issue créée ou marquée simulée
-- [ ] Pull Request ouverte
+- [x] propriétaire et dépôt vérifiés
+- [x] remote contrôlé et provenance préservée
+- [x] branches poussées sans forçage
+- [x] issue GitHub #1 créée
+- [x] Pull Request en brouillon #2 ouverte
 
 ## Étape 7 — Review et merge
 
