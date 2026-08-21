@@ -1,7 +1,7 @@
 "use strict";
 
 var CACHE_PREFIX = "motsportes-pwa";
-var CACHE_VERSION = "v1";
+var CACHE_VERSION = "v2";
 var STATIC_CACHE = CACHE_PREFIX + "-static-" + CACHE_VERSION;
 
 var STATIC_ASSETS = [
@@ -12,10 +12,11 @@ var STATIC_ASSETS = [
   "./js/app.js",
   "./manifest.webmanifest",
   "./data/data.json",
+  "./output/pdf/module-1-les-mots-qui-pesent-demo-ln-ia.pdf",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
   "./assets/images/hero-photo.png",
-  "./assets/images/canva/1.png",
+  "./assets/images/workflow-ln-ia-s21-s24.png",
   "./assets/images/canva/2.png",
   "./assets/images/canva/3.png",
   "./assets/images/canva/4.png",

@@ -1,0 +1,10 @@
+# Secrets et configuration locale
+.env
+.env.*
+node_modules/
+tmp/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/

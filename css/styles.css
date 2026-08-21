@@ -811,6 +811,61 @@ blockquote cite {
 
 .site-footer p { margin: 0.25rem 0; }
 
+.footer-meta { margin-top: 1rem !important; font-size: 0.78rem; opacity: 0.58; }
+
+/* WORKFLOW — affiche de démonstration */
+.workflow-section {
+  background: radial-gradient(circle at 15% 15%, rgba(40, 194, 255, 0.12), transparent 30%), linear-gradient(145deg, #07172d 0%, #0d2f5e 100%);
+  color: #fff;
+}
+.workflow-section .section-label { color: #69ddff; }
+.workflow-section .section-title, .workflow-section .section-intro { color: #fff; }
+.workflow-section .section-intro { opacity: 0.86; }
+.workflow-poster {
+  max-width: 1120px; margin: 2.25rem auto 0; padding: clamp(0.5rem, 2vw, 1rem);
+  border: 1px solid rgba(105, 221, 255, 0.38); border-radius: 22px;
+  background: rgba(255, 255, 255, 0.07); box-shadow: 0 22px 60px rgba(0, 0, 0, 0.32);
+}
+.workflow-poster img { display: block; width: 100%; height: auto; border-radius: 15px; }
+.workflow-poster figcaption {
+  padding: 1rem 0.5rem 0.35rem; text-align: center; font-family: var(--font-sans);
+  font-size: clamp(0.82rem, 2vw, 1rem); color: rgba(255, 255, 255, 0.88);
+}
+
+/* WHATSAPP — bouton 3D et flash lumineux */
+.whatsapp-3d {
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
+  gap: 0.55rem; min-height: 48px; padding: 0.78rem 1.25rem; overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.58); border-radius: 14px;
+  background: linear-gradient(145deg, #35e878 0%, #19b85a 55%, #087d3b 100%);
+  box-shadow: 0 8px 0 #086a35, 0 14px 28px rgba(5, 91, 45, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  color: #052f1a; font-family: var(--font-sans); font-weight: 800; text-decoration: none;
+  transform: translateY(-4px) perspective(500px) rotateX(2deg);
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+  animation: whatsapp-pulse 2.8s ease-in-out infinite;
+}
+.whatsapp-3d::after {
+  content: ""; position: absolute; z-index: -1; inset: -35% auto -35% -35%; width: 24%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.9), transparent);
+  transform: skewX(-18deg); animation: whatsapp-shine 2.8s ease-in-out infinite;
+}
+.whatsapp-3d:hover, .whatsapp-3d:focus-visible {
+  color: #02180d; filter: saturate(1.08) brightness(1.05); transform: translateY(-1px) perspective(500px) rotateX(0);
+  box-shadow: 0 5px 0 #086a35, 0 10px 22px rgba(5, 91, 45, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  outline: 3px solid #fff; outline-offset: 3px;
+}
+.whatsapp-3d:active { transform: translateY(3px); box-shadow: 0 1px 0 #086a35, 0 5px 12px rgba(5, 91, 45, 0.3); }
+.whatsapp-3d__flash { font-size: 1.25em; filter: drop-shadow(0 0 6px rgba(255, 242, 115, 0.95)); }
+.whatsapp-3d--hero { width: fit-content; }
+.whatsapp-3d--footer { margin: 1.4rem auto 0.5rem; }
+@keyframes whatsapp-pulse { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.12); } }
+@keyframes whatsapp-shine {
+  0%, 28% { left: -35%; opacity: 0; } 42% { opacity: 1; } 62%, 100% { left: 118%; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-3d, .whatsapp-3d::after { animation: none; }
+}
+
 /* ============================================================
    MEDIA QUERIES
    ============================================================ */
