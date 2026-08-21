@@ -832,6 +832,55 @@ blockquote cite {
   font-size: clamp(0.82rem, 2vw, 1rem); color: rgba(255, 255, 255, 0.88);
 }
 
+.session-posters {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.session-posters > h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  color: #fff;
+}
+
+.session-posters > p {
+  max-width: 720px;
+  margin: 0.75rem auto 1.75rem;
+  font-family: var(--font-sans);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.session-posters__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.session-poster-card {
+  padding: 0.7rem;
+  border: 1px solid rgba(245, 185, 66, 0.5);
+  border-radius: 20px;
+  background: rgba(3, 15, 31, 0.72);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.32);
+}
+
+.session-poster-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.session-poster-card figcaption {
+  padding: 0.9rem 0.5rem 0.3rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
 /* WHATSAPP — bouton 3D et flash lumineux */
 .whatsapp-3d {
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
@@ -875,6 +924,7 @@ blockquote cite {
   .examples-grid { grid-template-columns: 1fr 1fr; }
   .checklist-grid,
   .flashcards-grid { grid-template-columns: 1fr 1fr; }
+  .session-posters__grid { grid-template-columns: 1fr 1fr; }
 }
 
 @media (min-width: 768px) {
