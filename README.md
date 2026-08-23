@@ -20,6 +20,7 @@ Une affiche du workflow LN-IA est intégrée directement dans la page. Deux bout
 - données intégrées de secours ;
 - navigation responsive et utilisable au clavier ;
 - affiche visuelle du workflow des séances 21 à 24 ;
+- galerie des deux affiches repères de la séance 24 ;
 - accès WhatsApp animé en 3D au début et au pied de page ;
 - Module 1 de démonstration disponible en PDF ;
 - manifeste, service worker et page hors connexion.

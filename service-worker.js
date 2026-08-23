@@ -1,7 +1,7 @@
 "use strict";
 
 var CACHE_PREFIX = "motsportes-pwa";
-var CACHE_VERSION = "v2";
+var CACHE_VERSION = "v3";
 var STATIC_CACHE = CACHE_PREFIX + "-static-" + CACHE_VERSION;
 
 var STATIC_ASSETS = [
@@ -17,6 +17,8 @@ var STATIC_ASSETS = [
   "./assets/icons/icon-512.png",
   "./assets/images/hero-photo.png",
   "./assets/images/workflow-ln-ia-s21-s24.png",
+  "./assets/images/affiche-100-productions-ia.png",
+  "./assets/images/affiche-seance-24-module-06.png",
   "./assets/images/canva/2.png",
   "./assets/images/canva/3.png",
   "./assets/images/canva/4.png",
